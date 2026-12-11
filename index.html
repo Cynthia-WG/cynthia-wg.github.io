@@ -136,25 +136,27 @@
         <h3>Challenge 1: Linux Fundamentals - HackTheBox</h3>
         <ul>
           <li>
-            <strong>Problem Statement:</strong> Exploit a vulnerable login
-            portal to bypass authentication and retrieve the hidden admin flag.
+            <strong>Problem Statement:</strong> The challenge involved exploring
+            a Linux environment and understanding how to navigate its file
+            system, manage files and directories, work with user permissions,
+            and inspect system information.
           </li>
           <li>
-            <strong>Approach:</strong> Intercepted the login POST request,
-            tested input fields for SQL syntax errors, and injected a
-            boolean-based payload (<code>' OR 1=1--</code>) to authenticate as
-            the primary user.
+            <strong>Approach:</strong> Broke it down into different areas where
+            I explored the file management and navigation system, the user and
+            permission management and the Linux environment as a whole.
           </li>
-
+          <li><strong>Tools:</strong>Linux Terminal and Linux Manual Pages</li>
           <li>
-            <strong>Key Lessons Learned:</strong> Never concatenate raw user
-            input into database queries; always enforce parameterized queries
-            (prepared statements).
+            <strong>Key Lessons Learned:</strong>Although some concepts
+            initially presented challenges, I learned the importance of
+            understanding command syntax, interpreting terminal output and
+            troubleshooting errors.
           </li>
         </ul>
         <img
           src="assets/lab1-screenshot.png"
-          alt="Burp Suite request capture"
+          alt="Linux Fun"
           class="screenshot"
         />
       </article>
@@ -182,6 +184,32 @@
         </ul>
         <img
           src="assets/lab2-screenshot.png"
+          alt="Root shell terminal output"
+          class="screenshot"
+        />
+      </article>
+      <article class="lab-entry">
+        <h3>Challenge 3: Sweettooth Inc</h3>
+        <ul>
+          <li>
+            <strong>Problem Statement:</strong>This lab is designed to test
+            practical penetration-testing skills through the assessment of a
+            vulnerable Linux environment.
+          </li>
+          <li>
+            <strong>Approach:</strong>I analysed discovered information after
+            identifying the attack surface. Obtained access then escalaed my
+            privileges.
+          </li>
+          <li><strong>Tools Used:</strong> Linux CLI, Nmap, Docker</li>
+          <li>
+            <strong>Key Lessons Learned:</strong> How vulnerabilities and
+            misconfigurations can be identified and investigated within a Linux
+            environment.
+          </li>
+        </ul>
+        <img
+          src="assets/lab3-screenshot.png"
           alt="Root shell terminal output"
           class="screenshot"
         />
